@@ -1,6 +1,22 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "baseUrl": ".",
+    "paths": {
+      "@core/*": ["./src/core/*"],
+      "@data/*": ["./src/data/*"],
+      "@domain/*": ["./src/domain/*"],
+      "@hooks/*": ["src/core/hooks/*"],
+      "@presentation/*": ["./src/presentation/*"],
+      "@redux/*": ["./src/redux/*"],
+      "@utils/*": ["src/core/utils/*"]
+    },
+    "outDir": "./dist",
+    "strict": true,
+    "skipLibCheck": true,
+    "target": "ES2021",
+    "esModuleInterop": true
   }
 }
